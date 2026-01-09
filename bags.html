@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Bags - KATYURA ELITE | Luxury Designer Handbags</title>
+    <meta name="description"
+        content="Discover KATYURA ELITE's exquisite collection of luxury designer handbags. Timeless elegance meets contemporary style.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/collections.css">
+    <link rel="stylesheet" href="assets/css/images.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .bags-hero {
+            background: linear-gradient(135deg, #8B7355 0%, #5D4E37 100%);
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bags-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="none"/><path d="M0,50 Q25,40 50,50 T100,50" stroke="rgba(255,255,255,0.05)" fill="none" stroke-width="2"/></svg>');
+            opacity: 0.3;
+        }
+
+        .bags-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .bag-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .bag-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .bag-image {
+            width: 100%;
+            height: 350px;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bag-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.3) 100%);
+            z-index: 1;
+        }
+
+        .bag-image i {
+            font-size: 5rem;
+            color: #c9a96e;
+            opacity: 0.3;
+        }
+
+        .bag-info {
+            padding: 2rem;
+        }
+
+        .bag-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1a1a1a;
+        }
+
+        .bag-description {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .bag-price {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #c9a96e;
+            margin-bottom: 1rem;
+        }
+
+        .bag-features {
+            list-style: none;
+            padding: 0;
+            margin: 1rem 0;
+        }
+
+        .bag-features li {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .bag-features li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #c9a96e;
+            font-size: 1.2rem;
+        }
+
+        .bag-cta {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: #1a1a1a;
+            color: #fff;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            border: 2px solid #1a1a1a;
+        }
+
+        .bag-cta:hover {
+            background: transparent;
+            color: #1a1a1a;
+        }
+
+        .category-filter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.8rem 2rem;
+            background: transparent;
+            border: 2px solid #c9a96e;
+            color: #c9a96e;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: #c9a96e;
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            .bags-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo" data-aos="fade-down">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="KATYURA ELITE">
+                    <div class="logo-details">
+                        <span class="logo-text">KATYURA ELITE</span>
+                        <span class="logo-tagline">Luxury Crafted for the Exceptional Woman</span>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="collections.html" class="nav-link">Collections</a></li>
+                    <li><a href="bags.html" class="nav-link active">Bags</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="bespoke.html" class="nav-link">Bespoke</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="account.html" class="nav-link nav-link-cta">My Account</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="bags-hero">
+        <div class="page-hero-content" data-aos="fade-up">
+            <h1 class="page-hero-title" style="font-size: 4rem;">Stylish Bags</h1>
+            <p class="page-hero-subtitle">Timeless Elegance in Every Detail</p>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="section">
+        <div class="container text-center">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Designer Handbag Collection</h2>
+                <div class="designer-divider" style="margin: 1.5rem auto;"></div>
+                <p class="section-subtitle"
+                    style="max-width: 800px; margin: 0 auto; font-size: 1.1rem; line-height: 1.8;">
+                    Each handbag in our collection is a masterpiece of craftsmanship, combining premium materials
+                    with timeless design. From evening clutches to everyday totes, discover accessories that elevate
+                    every ensemble.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="category-filter" data-aos="fade-up">
+                <button class="filter-btn active">All Bags</button>
+                <button class="filter-btn">Clutches</button>
+                <button class="filter-btn">Totes</button>
+                <button class="filter-btn">Shoulder Bags</button>
+                <button class="filter-btn">Evening Bags</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bags Grid -->
+    <section class="section" style="padding-top: 2rem;">
+        <div class="container">
+            <div class="bags-grid">
+                <!-- Bag 1: Burgundy Evening Clutch -->
+                <div class="bag-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bag-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&h=800&fit=crop'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="bag-info">
+                        <h3 class="bag-name">Crimson Elegance Clutch</h3>
+                        <p class="bag-description">Exquisite burgundy leather evening clutch with gold-plated hardware
+                            and detachable chain strap.</p>
+                        <p class="bag-price">₹45,000</p>
+                        <ul class="bag-features">
+                            <li>Premium Italian leather</li>
+                            <li>24K gold-plated accents</li>
+                            <li>Silk-lined interior</li>
+                            <li>Detachable chain strap</li>
+                        </ul>
+                        <a href="#" class="bag-cta">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bag 2: Champagne Tote -->
+                <div class="bag-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bag-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&h=800&fit=crop'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="bag-info">
+                        <h3 class="bag-name">Golden Hour Tote</h3>
+                        <p class="bag-description">Sophisticated champagne leather tote with structured silhouette and
+                            crocodile embossing.</p>
+                        <p class="bag-price">₹65,000</p>
+                        <ul class="bag-features">
+                            <li>Crocodile-embossed leather</li>
+                            <li>Spacious interior compartments</li>
+                            <li>Magnetic closure</li>
+                            <li>Gold metal hardware</li>
+                        </ul>
+                        <a href="#" class="bag-cta">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bag 3: Classic Black Shoulder -->
+                <div class="bag-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bag-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&h=800&fit=crop'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="bag-info">
+                        <h3 class="bag-name">Noir Prestige Shoulder Bag</h3>
+                        <p class="bag-description">Timeless black quilted leather shoulder bag with iconic chain strap
+                            and signature clasp.</p>
+                        <p class="bag-price">₹85,000</p>
+                        <ul class="bag-features">
+                            <li>Diamond-quilted lambskin</li>
+                            <li>Gold-tone chain strap</li>
+                            <li>Turn-lock closure</li>
+                            <li>Multiple interior pockets</li>
+                        </ul>
+                        <a href="#" class="bag-cta">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bag 4: Pearl White Crossbody -->
+                <div class="bag-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bag-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=800&fit=crop'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="bag-info">
+                        <h3 class="bag-name">Pearl Essence Crossbody</h3>
+                        <p class="bag-description">Elegant pearl white leather crossbody with adjustable strap and
+                            modern minimalist design.</p>
+                        <p class="bag-price">₹38,000</p>
+                        <ul class="bag-features">
+                            <li>Soft pebbled leather</li>
+                            <li>Adjustable crossbody strap</li>
+                            <li>Zip closure</li>
+                            <li>Silver-tone hardware</li>
+                        </ul>
+                        <a href="#" class="bag-cta">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bag 5: Emerald Evening Minaudière -->
+                <div class="bag-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bag-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1564422170194-896b89110ef8?w=600&h=800&fit=crop'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="bag-info">
+                        <h3 class="bag-name">Emerald Dream Minaudière</h3>
+                        <p class="bag-description">Opulent emerald satin evening box clutch adorned with Swarovski
+                            crystals and jeweled clasp.</p>
+                        <p class="bag-price">₹95,000</p>
+                        <ul class="bag-features">
+                            <li>Hand-embellished crystals</li>
+                            <li>Jeweled frame closure</li>
+                            <li>Removable chain</li>
+                            <li>Limited edition piece</li>
+                        </ul>
+                        <a href="#" class="bag-cta">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Bag 6: Caramel Hobo -->
+                <div class="bag-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bag-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&h=800&fit=crop'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="bag-info">
+                        <h3 class="bag-name">Caramel Comfort Hobo</h3>
+                        <p class="bag-description">Luxuriously soft caramel suede hobo bag with slouchy silhouette and
+                            bohemian elegance.</p>
+                        <p class="bag-price">₹52,000</p>
+                        <ul class="bag-features">
+                            <li>Buttery soft suede</li>
+                            <li>Relaxed hobo shape</li>
+                            <li>Braided leather handles</li>
+                            <li>Magnetic snap closure</li>
+                        </ul>
+                        <a href="#" class="bag-cta">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">About KATYURA ELITE</h3>
+                    <p class="footer-text">
+                        Crafting exceptional couture and luxury accessories for the extraordinary woman.
+                        Each piece is a testament to luxury, artistry, and timeless elegance.
+                    </p>
+                    <a href="about.html" class="footer-link">Our Story <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="bags.html">Stylish Bags</a></li>
+                        <li><a href="bespoke.html">Bespoke Service</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KATYURA ELITE. All rights reserved. Designed by Yogesh Katyura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function () {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+
+                // In a real implementation, this would filter the bag cards
+                console.log('Filter:', this.textContent);
+            });
+        });
+    </script>
+</body>
+
+</html>

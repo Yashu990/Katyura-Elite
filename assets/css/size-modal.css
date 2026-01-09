@@ -1,0 +1,470 @@
+/* Size Recommendation Modal Styles */
+.size-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2000;
+    display: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.size-modal.active {
+    opacity: 1;
+    visibility: visible;
+    display: block;
+}
+
+.size-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 9, 8, 0.9);
+    backdrop-filter: blur(8px);
+}
+
+.size-modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    width: 90%;
+    max-width: 500px;
+    padding: 3rem 2rem;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.size-modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: transparent;
+    border: none;
+    font-size: 1.2rem;
+    color: #999;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.size-modal-close:hover {
+    color: #1a1a1a;
+}
+
+.size-step {
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+.size-step.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.size-icon-large {
+    font-size: 3rem;
+    color: #c9a96e;
+    margin-bottom: 1.5rem;
+}
+
+.size-step h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #1a1a1a;
+}
+
+.size-step p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.size-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+.size-note {
+    margin-top: 1.5rem;
+    font-size: 0.75rem;
+    color: #999;
+}
+
+/* Steps Specifics */
+
+/* Camera Viewport */
+.camera-viewport {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: #000;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#camera-stream {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.camera-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.silhouette-guide {
+    width: 200px;
+    height: 80%;
+    border: 2px dashed rgba(255, 255, 255, 0.5);
+    border-radius: 100px;
+}
+
+.capture-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.shutter-circle {
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+/* Form Styles */
+.size-form {
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.gender-select {
+    display: flex;
+    gap: 1rem;
+}
+
+.gender-btn {
+    flex: 1;
+    padding: 0.8rem;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.gender-btn.active {
+    background: #1a1a1a;
+    color: #fff;
+    border-color: #1a1a1a;
+}
+
+.input-with-unit {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-unit input {
+    width: 100%;
+    padding: 0.8rem;
+    padding-right: 3rem;
+    border: 1px solid #ddd;
+    background: #f9f9f9;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.unit {
+    position: absolute;
+    right: 1rem;
+    color: #999;
+    font-size: 0.8rem;
+}
+
+/* Loading Animation */
+.scanning-animation {
+    width: 100px;
+    height: 150px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    margin: 0 auto 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.scan-body {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.05);
+    /* Placeholder body */
+}
+
+.scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #c9a96e;
+    box-shadow: 0 0 10px #c9a96e;
+    animation: scan 2s infinite linear;
+}
+
+@keyframes scan {
+    0% {
+        top: 0;
+        opacity: 0;
+    }
+
+    5% {
+        opacity: 1;
+    }
+
+    95% {
+        opacity: 1;
+    }
+
+    100% {
+        top: 100%;
+        opacity: 0;
+    }
+}
+
+.loading-status {
+    color: #c9a96e;
+    font-style: italic;
+}
+
+/* Result Styles */
+.result-badge {
+    margin-bottom: 2rem;
+}
+
+.size-label {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    color: #999;
+    margin-bottom: 0.5rem;
+}
+
+.size-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    font-weight: 700;
+    color: #c9a96e;
+    line-height: 1;
+}
+
+.result-details {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 4px;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.stat-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 6px;
+    background: #ddd;
+    margin: 0 1rem;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #c9a96e;
+}
+
+.recommended-styles {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.mini-product {
+    width: 100px;
+}
+
+.mini-product img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+/* Virtual Try-On Modal Specifics */
+.tryon-content {
+    background: #1a1a1a;
+    /* Dark theme for tech feel */
+    color: #fff;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.tryon-container {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.tryon-header {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tryon-header h2 {
+    color: #c9a96e;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.tryon-header p {
+    color: #aaa;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.tryon-viewport {
+    flex: 1;
+    position: relative;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#tryon-canvas {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.tryon-loader {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid rgba(255, 255, 255, 0.1);
+    border-left-color: #c9a96e;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.tryon-controls {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2rem;
+    align-items: center;
+    pointer-events: none;
+    /* Let clicks pass through except buttons */
+}
+
+.tryon-controls button,
+.tryon-controls .garment-selector {
+    pointer-events: auto;
+}
+
+.garment-selector {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.9rem;
+}
+
+.tryon-footer {
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.meta-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-text .fa-tshirt {
+    margin-right: 5px;
+}

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - KATYURA ELITE | Luxury Women's Couture</title>
+    <meta name="description"
+        content="Manage your KATYURA ELITE account, view order history, and schedule bespoke consultations.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/account.css">
+    <link rel="stylesheet" href="assets/css/images.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo" data-aos="fade-down">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="KATYURA ELITE">
+                    <div class="logo-details">
+                        <span class="logo-text">KATYURA ELITE</span>
+                        <span class="logo-tagline">Luxury Crafted for the Exceptional Woman</span>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="collections.html" class="nav-link">Collections</a></li>
+                    <li><a href="bags.html" class="nav-link">Bags</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="bespoke.html" class="nav-link">Bespoke</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="account.html" class="nav-link active nav-link-cta">My Account</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero account-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content" data-aos="fade-up">
+            <h1 class="page-hero-title">My Account</h1>
+            <p class="page-hero-subtitle">Welcome to Your Personal Atelier</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="account-container section">
+        <div class="container">
+
+            <!-- Auth Section (Login/Register) -->
+            <div class="auth-wrapper" id="auth-section">
+                <!-- Login Column -->
+                <div class="auth-column" data-aos="fade-right">
+                    <h2 class="auth-title">Login</h2>
+                    <p class="auth-subtitle">Welcome back to your refined experience.</p>
+                    <form class="auth-form" onsubmit="event.preventDefault(); loginDemo();">
+                        <div class="form-group">
+                            <label for="login-email">Email Address</label>
+                            <input type="email" id="login-email" class="form-control" placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" class="form-control" placeholder="••••••••">
+                        </div>
+                        <div class="form-actions">
+                            <div class="remember-me">
+                                <input type="checkbox" id="remember">
+                                <label for="remember">Remember me</label>
+                            </div>
+                            <a href="#" class="forgot-password">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+                    </form>
+                </div>
+
+                <!-- Divider -->
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+
+                <!-- Register Column -->
+                <div class="auth-column" data-aos="fade-left">
+                    <h2 class="auth-title">Register</h2>
+                    <p class="auth-subtitle">Create an account to enjoy exclusive benefits.</p>
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Priority access to new collections</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Schedule bespoke consultations easily</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check"></i>
+                            <span>Track your orders and history</span>
+                        </div>
+                    </div>
+                    <form class="auth-form" onsubmit="event.preventDefault(); loginDemo();">
+                        <div class="form-group">
+                            <label for="reg-email">Email Address</label>
+                            <input type="email" id="reg-email" class="form-control" placeholder="your@email.com">
+                        </div>
+                        <button type="submit" class="btn btn-secondary btn-block">Create Account</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Dashboard Section (Hidden by default) -->
+            <div class="dashboard-wrapper" id="dashboard-section" style="display: none;">
+
+                <!-- Sidebar Navigation -->
+                <div class="dashboard-sidebar">
+                    <div class="user-profile-summary">
+                        <div class="user-avatar">
+                            <span>JD</span> <!-- Initials -->
+                        </div>
+                        <div class="user-info">
+                            <h3 class="user-name">Jane Doe</h3>
+                            <span class="member-since">Member since 2024</span>
+                        </div>
+                    </div>
+                    <nav class="dashboard-nav">
+                        <button class="dash-nav-link active" onclick="switchTab('dashboard')">
+                            <i class="fas fa-home"></i> Dashboard
+                        </button>
+                        <button class="dash-nav-link" onclick="switchTab('appointments')">
+                            <i class="fas fa-calendar-alt"></i> Book Appointment
+                        </button>
+                        <button class="dash-nav-link" onclick="switchTab('orders')">
+                            <i class="fas fa-shopping-bag"></i> Orders / Collections
+                        </button>
+                        <button class="dash-nav-link" onclick="switchTab('profile')">
+                            <i class="fas fa-user-edit"></i> Profile
+                        </button>
+                        <button class="dash-nav-link logout-btn" onclick="logoutDemo()">
+                            <i class="fas fa-sign-out-alt"></i> Logout
+                        </button>
+                    </nav>
+                </div>
+
+                <!-- Dashboard Content Area -->
+                <div class="dashboard-content">
+
+                    <!-- TAB 1: Dashboard Home -->
+                    <div class="tab-content active" id="tab-dashboard">
+                        <h2 class="tab-title">Welcome back, Jane</h2>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon"><i class="fas fa-box-open"></i></div>
+                                <div class="stat-details">
+                                    <span class="stat-value">2</span>
+                                    <span class="stat-label">Total Orders</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                                <div class="stat-details">
+                                    <span class="stat-value">1</span>
+                                    <span class="stat-label">Upcoming Appointment</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                                <div class="stat-details">
+                                    <span class="stat-value">5</span>
+                                    <span class="stat-label">Wishlist Items</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="recent-activity">
+                            <h3 class="section-heading">Recent Activity</h3>
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-date">Oct 24, 2025</div>
+                                    <div class="activity-desc">Scheduled a bespoke consultation for <span
+                                            class="highlight">Nov 05, 2025</span></div>
+                                    <div class="activity-status pending">Upcoming</div>
+                                </div>
+                                <div class="activity-item">
+                                    <div class="activity-date">Sep 15, 2025</div>
+                                    <div class="activity-desc">Purchased <span class="highlight">Midnight
+                                            Serenade</span></div>
+                                    <div class="activity-status completed">Delivered</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: Book Appointment -->
+                    <div class="tab-content" id="tab-appointments">
+                        <h2 class="tab-title">Your Appointments</h2>
+
+                        <!-- Upcoming List -->
+                        <div class="appointment-card upcoming">
+                            <div class="appt-date">
+                                <span class="day">05</span>
+                                <span class="month">Nov</span>
+                            </div>
+                            <div class="appt-details">
+                                <h3>Private Consultation - Bridal</h3>
+                                <div class="appt-meta">
+                                    <span><i class="far fa-clock"></i> 10:00 AM</span>
+                                    <span><i class="fas fa-video"></i> Virtual Consultation</span>
+                                </div>
+                                <p>Discussion regarding initial sketches for custom bridal gown.</p>
+                            </div>
+                            <div class="appt-actions">
+                                <button class="btn btn-sm btn-outline">Reschedule</button>
+                            </div>
+                        </div>
+
+                        <!-- Book New CTA -->
+                        <div class="book-new-cta">
+                            <h3>Ready for your next masterpiece?</h3>
+                            <p>Schedule a new consultation with our design experts.</p>
+                            <a href="bespoke.html" class="btn btn-primary">Book New Appointment</a>
+                        </div>
+                    </div>
+
+                    <!-- TAB 3: Orders -->
+                    <div class="tab-content" id="tab-orders">
+                        <h2 class="tab-title">Order History</h2>
+                        <div class="orders-list">
+                            <!-- Order Item 1 -->
+                            <div class="order-item">
+                                <div class="order-header">
+                                    <span class="order-id">Order #KE-8834</span>
+                                    <span class="order-date">Sep 15, 2025</span>
+                                </div>
+                                <div class="order-body">
+                                    <div class="order-product-img"
+                                        style="background-image: url('assets/images/collection_midnight_serenade_1767864314228.png');">
+                                    </div>
+                                    <div class="order-product-details">
+                                        <h4>Midnight Serenade</h4>
+                                        <p>Size: Custom | Color: Midnight Blue</p>
+                                        <span class="order-price">Price on Request</span>
+                                    </div>
+                                    <div class="order-status-wrapper">
+                                        <span class="status-badge delivered">Delivered</span>
+                                        <button class="btn btn-text btn-sm">View Invoice</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Order Item 2 -->
+                            <div class="order-item">
+                                <div class="order-header">
+                                    <span class="order-id">Order #KE-7102</span>
+                                    <span class="order-date">Feb 10, 2025</span>
+                                </div>
+                                <div class="order-body">
+                                    <div class="order-product-img"
+                                        style="background-image: url('assets/images/collection_golden_horizon_1767864357028.png');">
+                                    </div>
+                                    <div class="order-product-details">
+                                        <h4>Golden Horizon</h4>
+                                        <p>Size: 38 (EU) | Color: Sunset Gold</p>
+                                        <span class="order-price">Price on Request</span>
+                                    </div>
+                                    <div class="order-status-wrapper">
+                                        <span class="status-badge delivered">Delivered</span>
+                                        <button class="btn btn-text btn-sm">View Invoice</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 4: Profile -->
+                    <div class="tab-content" id="tab-profile">
+                        <h2 class="tab-title">Profile Settings</h2>
+                        <form class="profile-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>First Name</label>
+                                    <input type="text" class="form-control" value="Jane">
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name</label>
+                                    <input type="text" class="form-control" value="Doe">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" class="form-control" value="jane.doe@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" class="form-control" value="+1 (555) 123-4567">
+                            </div>
+
+                            <h3 class="section-subheading">Change Password</h3>
+                            <div class="form-group">
+                                <label>Current Password</label>
+                                <input type="password" class="form-control" placeholder="••••••••">
+                            </div>
+                            <div class="form-group">
+                                <label>New Password</label>
+                                <input type="password" class="form-control" placeholder="New password">
+                            </div>
+
+                            <button type="button" class="btn btn-primary">Save Changes</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section" data-aos="fade-up">
+                    <h3 class="footer-title">About KATYURA ELITE</h3>
+                    <p class="footer-text">
+                        Crafting exceptional couture for the extraordinary woman.
+                        Each piece is a testament to luxury, artistry, and timeless elegance.
+                    </p>
+                    <a href="about.html" class="footer-link">Behind the Scenes <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="bags.html">Stylish Bags</a></li>
+                        <li><a href="bespoke.html">Bespoke Service</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="account.html">My Account</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Pinterest">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KATYURA ELITE. All rights reserved. Designed by Yogesh Katyura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <!-- Simple inline script for account page logic -->
+    <script>
+        // Init AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Simple mock authentication logic
+        function loginDemo() {
+            document.getElementById('auth-section').style.display = 'none';
+            document.getElementById('dashboard-section').style.display = 'flex';
+            // Scroll to top of dashboard
+            document.querySelector('.account-hero').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function logoutDemo() {
+            document.getElementById('dashboard-section').style.display = 'none';
+            document.getElementById('auth-section').style.display = 'flex';
+            // Scroll to top
+            document.querySelector('.account-hero').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Tab Switching Logic
+        function switchTab(tabId) {
+            // Hide all contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Show selected content
+            document.getElementById('tab-' + tabId).classList.add('active');
+
+            // Update nav buttons
+            const navLinks = document.querySelectorAll('.dash-nav-link');
+            navLinks.forEach(link => link.classList.remove('active'));
+
+            // Find the button that called this function (rough match)
+            // Ideally passing 'this' would be better, but we can find by onclick text
+            // Or simpler: iterate and check which one calls this tabId
+            // For now, let's just use event.currentTarget if possible, or querySelector based on known structure
+
+            // Re-selecting based on tabId mapping manually for simplicity in this vanilla block
+            // Actually, let's just use the index approach or add IDs to buttons. 
+            // Better: 
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+
+</html>

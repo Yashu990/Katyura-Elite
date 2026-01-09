@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - KATYURA ELITE | Luxury Women's Couture</title>
+    <meta name="description"
+        content="Browse our exclusive collections: Evening, Bridal, and Resort couture. Handcrafted luxury for the exceptional woman.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/collections.css">
+    <link rel="stylesheet" href="assets/css/images.css">
+    <link rel="stylesheet" href="assets/css/size-modal.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo" data-aos="fade-down">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="KATYURA ELITE">
+                    <div class="logo-details">
+                        <span class="logo-text">KATYURA ELITE</span>
+                        <span class="logo-tagline">Luxury Crafted for the Exceptional Woman</span>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="collections.html" class="nav-link active">Collections</a></li>
+                    <li><a href="bags.html" class="nav-link">Bags</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="bespoke.html" class="nav-link">Bespoke</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="account.html" class="nav-link nav-link-cta">My Account</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero collections-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content" data-aos="fade-up">
+            <h1 class="page-hero-title">Our Collections</h1>
+            <p class="page-hero-subtitle">Timeless Elegance, Crafted to Perfection</p>
+        </div>
+    </section>
+
+    <!-- Filter Section with Size Recommendation -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-row"
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <div class="filter-controls" data-aos="fade-right">
+                    <button class="filter-btn active" data-filter="all">All Collections</button>
+                    <button class="filter-btn" data-filter="evening">Evening</button>
+                    <button class="filter-btn" data-filter="bridal">Bridal</button>
+                    <button class="filter-btn" data-filter="resort">Resort</button>
+                </div>
+
+                <div class="size-recommendation-cta" data-aos="fade-left">
+                    <button class="btn btn-primary" onclick="openSizeModal()">
+                        <i class="fas fa-camera"></i> Find My Perfect Fit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <section class="collections-section section">
+        <div class="container">
+            <div class="collections-grid" id="collections-grid">
+                <!-- Collection Item 1 -->
+                <div class="collection-item" data-category="evening" data-aos="fade-up">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-midnight"></div>
+                        <div class="collection-badge limited">Limited Edition</div>
+                        <div class="collection-quick-view" onclick="openQuickView(0)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Evening Collection</span>
+                        <h3 class="collection-title">Midnight Serenade</h3>
+                        <p class="collection-description">A symphony of midnight blue silk with hand-embroidered
+                            celestial motifs</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <div class="meta-actions">
+                                <button class="btn btn-text"
+                                    onclick="openTryOn('Midnight Serenade', 'assets/images/collection_midnight_serenade_1767864314228.png')"><i
+                                        class="fas fa-tshirt"></i> Try On</button>
+                                <button class="btn btn-text"
+                                    onclick="contactForPiece('Midnight Serenade')">Inquire</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 2 -->
+                <div class="collection-item" data-category="bridal" data-aos="fade-up" data-aos-delay="100">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-ethereal"></div>
+                        <div class="collection-badge new">New Arrival</div>
+                        <div class="collection-quick-view" onclick="openQuickView(1)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Bridal Collection</span>
+                        <h3 class="collection-title">Ethereal Dream</h3>
+                        <p class="collection-description">Delicate ivory lace with pearl embellishments and a cathedral
+                            train</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <div class="meta-actions">
+                                <button class="btn btn-text"
+                                    onclick="openTryOn('Ethereal Dream', 'assets/images/collection_ethereal_dream_1767864336044.png')"><i
+                                        class="fas fa-tshirt"></i> Try On</button>
+                                <button class="btn btn-text"
+                                    onclick="contactForPiece('Ethereal Dream')">Inquire</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 3 -->
+                <div class="collection-item" data-category="resort" data-aos="fade-up" data-aos-delay="200">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-golden"></div>
+                        <div class="collection-quick-view" onclick="openQuickView(2)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Resort Collection</span>
+                        <h3 class="collection-title">Golden Horizon</h3>
+                        <p class="collection-description">Flowing chiffon in sunset gold with bohemian elegance</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <div class="meta-actions">
+                                <button class="btn btn-text"
+                                    onclick="openTryOn('Golden Horizon', 'assets/images/collection_golden_horizon_1767864357028.png')"><i
+                                        class="fas fa-tshirt"></i> Try On</button>
+                                <button class="btn btn-text"
+                                    onclick="contactForPiece('Golden Horizon')">Inquire</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 4 -->
+                <div class="collection-item" data-category="evening" data-aos="fade-up" data-aos-delay="300">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-royal"></div>
+                        <div class="collection-badge limited">Limited Edition</div>
+                        <div class="collection-quick-view" onclick="openQuickView(3)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Evening Collection</span>
+                        <h3 class="collection-title">Royal Mystique</h3>
+                        <p class="collection-description">Deep purple velvet with regal gold embroidery and Swarovski
+                            crystals</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <div class="meta-actions">
+                                <button class="btn btn-text"
+                                    onclick="openTryOn('Royal Mystique', 'assets/images/collection_royal_mystique_1767864379512.png')"><i
+                                        class="fas fa-tshirt"></i> Try On</button>
+                                <button class="btn btn-text"
+                                    onclick="contactForPiece('Royal Mystique')">Inquire</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 5 -->
+                <div class="collection-item" data-category="bridal" data-aos="fade-up">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-champagne"></div>
+                        <div class="collection-quick-view" onclick="openQuickView(4)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Bridal Collection</span>
+                        <h3 class="collection-title">Champagne Elegance</h3>
+                        <p class="collection-description">Sophisticated champagne satin with Art Deco beading</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <button class="btn btn-text"
+                                onclick="contactForPiece('Champagne Elegance')">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 6 -->
+                <div class="collection-item" data-category="resort" data-aos="fade-up" data-aos-delay="100">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-ocean"></div>
+                        <div class="collection-quick-view" onclick="openQuickView(5)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Resort Collection</span>
+                        <h3 class="collection-title">Ocean Breeze</h3>
+                        <p class="collection-description">Flowing azure linen with hand-painted wave details</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <button class="btn btn-text" onclick="contactForPiece('Ocean Breeze')">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 7 -->
+                <div class="collection-item" data-category="evening" data-aos="fade-up" data-aos-delay="200">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-crimson"></div>
+                        <div class="collection-badge new">New Arrival</div>
+                        <div class="collection-quick-view" onclick="openQuickView(6)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Evening Collection</span>
+                        <h3 class="collection-title">Crimson Passion</h3>
+                        <p class="collection-description">Bold red silk with dramatic mermaid silhouette</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <button class="btn btn-text" onclick="contactForPiece('Crimson Passion')">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 8 -->
+                <div class="collection-item" data-category="bridal" data-aos="fade-up" data-aos-delay="300">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-winter"></div>
+                        <div class="collection-quick-view" onclick="openQuickView(7)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Bridal Collection</span>
+                        <h3 class="collection-title">Winter Romance</h3>
+                        <p class="collection-description">Ice blue tulle with snowflake crystal embellishments</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <button class="btn btn-text" onclick="contactForPiece('Winter Romance')">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 9 -->
+                <div class="collection-item" data-category="resort" data-aos="fade-up">
+                    <div class="collection-image-wrapper">
+                        <div class="collection-image collection-img-coral"></div>
+                        <div class="collection-quick-view" onclick="openQuickView(8)">
+                            <i class="fas fa-search-plus"></i>
+                            <span>Quick View</span>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <span class="collection-category">Resort Collection</span>
+                        <h3 class="collection-title">Coral Sunset</h3>
+                        <p class="collection-description">Vibrant coral silk with tropical-inspired prints</p>
+                        <div class="collection-meta">
+                            <span class="collection-price">Request Price</span>
+                            <button class="btn btn-text" onclick="contactForPiece('Coral Sunset')">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-section" data-aos="fade-up">
+                <button class="btn btn-primary" id="load-more-btn">Load More Collections</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section" data-aos="fade-up">
+                    <h3 class="footer-title">About KATYURA ELITE</h3>
+                    <p class="footer-text">
+                        Crafting exceptional couture for the extraordinary woman.
+                        Each piece is a testament to luxury, artistry, and timeless elegance.
+                    </p>
+                    <a href="about.html" class="footer-link">Behind the Scenes <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="bags.html">Stylish Bags</a></li>
+                        <li><a href="bespoke.html">Bespoke Service</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Pinterest">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KATYURA ELITE. All rights reserved. Designed by Yogesh Katyura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quick-view-modal">
+        <div class="quick-view-overlay" onclick="closeQuickView()"></div>
+        <div class="quick-view-content">
+            <button class="quick-view-close" onclick="closeQuickView()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="quick-view-grid">
+                <div class="quick-view-image">
+                    <div class="quick-view-img" id="quick-view-img"></div>
+                </div>
+                <div class="quick-view-details">
+                    <span class="quick-view-category" id="quick-view-category"></span>
+                    <h2 class="quick-view-title" id="quick-view-title"></h2>
+                    <p class="quick-view-description" id="quick-view-description"></p>
+                    <div class="quick-view-features">
+                        <h4>Features:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Handcrafted by master artisans</li>
+                            <li><i class="fas fa-check"></i> Premium luxury fabrics</li>
+                            <li><i class="fas fa-check"></i> Custom fit available</li>
+                            <li><i class="fas fa-check"></i> Limited availability</li>
+                        </ul>
+                    </div>
+                    <div class="quick-view-actions">
+                        <a href="bespoke.html" class="btn btn-primary">Request Private Consultation</a>
+                        <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Size Recommendation Modal -->
+    <div class="size-modal" id="size-modal">
+        <div class="size-modal-overlay" onclick="closeSizeModal()"></div>
+        <div class="size-modal-content">
+            <button class="size-modal-close" onclick="closeSizeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <!-- Step 1: Intro -->
+            <div class="size-step step-intro active" id="step-intro">
+                <div class="size-icon-large">
+                    <i class="fas fa-magic"></i>
+                </div>
+                <h2>Find Your Perfect Fit</h2>
+                <p>Allow our AI-assisted tool to recommend the best size for you based on a quick photo scan and your
+                    details.</p>
+                <div class="size-actions">
+                    <button class="btn btn-primary" onclick="startCameraStep()">
+                        <i class="fas fa-camera"></i> Scan with Camera
+                    </button>
+                    <!-- <button class="btn btn-secondary">Upload Photo</button> -->
+                </div>
+                <p class="size-note"><i class="fas fa-lock"></i> Your photos are processed privately and never stored.
+                </p>
+            </div>
+
+            <!-- Step 2: Camera Capture -->
+            <div class="size-step step-camera" id="step-camera">
+                <h2>Position Yourself</h2>
+                <p>Stand back and align your full body within the frame.</p>
+                <div class="camera-viewport">
+                    <video id="camera-stream" autoplay playsinline></video>
+                    <canvas id="camera-canvas" style="display:none;"></canvas>
+                    <div class="camera-overlay">
+                        <div class="silhouette-guide"></div>
+                    </div>
+                </div>
+                <div class="size-actions">
+                    <button class="btn btn-primary capture-btn" onclick="capturePhoto()">
+                        <div class="shutter-circle"></div> Capture
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 3: Details Form -->
+            <div class="size-step step-details" id="step-details">
+                <h2>One Last Detail</h2>
+                <p>Help us refine the recommendation with your measurements.</p>
+                <div class="size-form">
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="gender-select">
+                            <button class="gender-btn active" onclick="selectGender(this, 'female')">Female</button>
+                            <button class="gender-btn" onclick="selectGender(this, 'male')">Male</button>
+                        </div>
+                    </div>
+                    <div class="form-row" style="display: flex; gap: 1rem;">
+                        <div class="form-group" style="flex:1;">
+                            <label>Height</label>
+                            <div class="input-with-unit">
+                                <input type="number" id="height-input" placeholder="170" value="170"><span
+                                    class="unit">cm</span>
+                            </div>
+                        </div>
+                        <div class="form-group" style="flex:1;">
+                            <label>Weight</label>
+                            <div class="input-with-unit">
+                                <input type="number" id="weight-input" placeholder="60" value="60"><span
+                                    class="unit">kg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="size-actions">
+                    <button class="btn btn-primary" onclick="analyzeData()">Analyze Fit</button>
+                </div>
+            </div>
+
+            <!-- Step 4: Loading Analysis -->
+            <div class="size-step step-loading" id="step-loading">
+                <div class="scanning-animation">
+                    <div class="scan-line"></div>
+                    <div class="scan-body"></div>
+                </div>
+                <h3>Analyzing Body Metrics...</h3>
+                <p class="loading-status">Measuring proportions...</p>
+            </div>
+
+            <!-- Step 5: Results -->
+            <div class="size-step step-result" id="step-result">
+                <div class="result-badge">
+                    <span class="size-label">Recommended Size</span>
+                    <span class="size-value" id="recommended-size">M</span>
+                </div>
+
+                <div class="result-details">
+                    <div class="stat-row">
+                        <span>Confidence Score</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 94%;"></div>
+                        </div>
+                        <span>94%</span>
+                    </div>
+                    <p class="fit-advice" id="fit-advice">
+                        Based on your scan, a <strong>Medium</strong> will provide the perfect tailored fit around the
+                        waist while allowing comfortable movement.
+                    </p>
+                </div>
+
+                <h3>Best Styles For You</h3>
+                <div class="recommended-styles">
+                    <div class="mini-product">
+                        <img src="assets/images/collection_midnight_serenade_1767864314228.png" alt="Style 1">
+                        <span>Midnight Serenade</span>
+                    </div>
+                    <div class="mini-product">
+                        <img src="assets/images/collection_golden_horizon_1767864357028.png" alt="Style 2">
+                        <span>Golden Horizon</span>
+                    </div>
+                </div>
+
+                <div class="size-actions">
+                    <button class="btn btn-primary" onclick="closeSizeModal()">Shop Now</button>
+                    <button class="btn btn-text" onclick="resetSizeFlow()">Retake Scan</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Try-On Modal -->
+    <div class="size-modal" id="tryon-modal">
+        <div class="size-modal-overlay" onclick="closeTryOnModal()"></div>
+        <div class="size-modal-content tryon-content" style="max-width: 800px; width: 95%;">
+            <button class="size-modal-close" onclick="closeTryOnModal()">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="tryon-container">
+                <div class="tryon-header">
+                    <h2>Virtual Try-On</h2>
+                    <p>See how this masterpiece looks on you in real-time.</p>
+                </div>
+
+                <div class="tryon-viewport">
+                    <!-- Camera Video (Hidden, used for processing) -->
+                    <video id="tryon-video" class="input_video" autoplay playsinline style="display:none;"></video>
+                    <!-- Output Canvas -->
+                    <canvas id="tryon-canvas" width="640" height="480"></canvas>
+
+                    <div class="tryon-loader" id="tryon-loader">
+                        <div class="spinner"></div>
+                        <p>Loading AI Model...</p>
+                    </div>
+
+                    <div class="tryon-controls">
+                        <button class="btn btn-sm btn-light" onclick="switchCamera()">
+                            <i class="fas fa-sync-alt"></i> Switch Camera
+                        </button>
+                        <div class="garment-selector">
+                            <!-- Will be populated dynamically or static for now -->
+                            <span id="current-garment-name">Selected Garment</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tryon-footer">
+                    <p class="privacy-note"><i class="fas fa-shield-alt"></i> Processing happens entirely on your
+                        device.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- MediaPipe dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js" crossorigin="anonymous"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/collections.js"></script>
+    <script src="assets/js/size-modal.js"></script>
+    <script src="assets/js/try-on.js"></script>
+</body>
+
+</html>

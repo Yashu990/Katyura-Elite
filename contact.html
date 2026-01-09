@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - KATYURA ELITE | Luxury Couture by Yogesh Katyura</title>
+    <meta name="description"
+        content="Get in touch with KATYURA ELITE. Visit our atelier, schedule an appointment, or inquire about our collections.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/about.css"> <!-- Reuse about styles for layout -->
+    <link rel="stylesheet" href="assets/css/images.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .contact-info-item {
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: #f9f9f9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #c9a96e;
+            font-size: 1.2rem;
+            margin-right: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .contact-details h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: #1a1614;
+        }
+
+        .contact-details p {
+            font-family: 'Montserrat', sans-serif;
+            color: #666;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            background: #eee;
+            margin-top: 4rem;
+            position: relative;
+        }
+
+        .map-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #e9e9e9;
+            color: #999;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+        }
+
+        .contact-form {
+            background: #fff;
+            padding: 2rem;
+            border: 1px solid #eee;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo" data-aos="fade-down">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="KATYURA ELITE">
+                    <div class="logo-details">
+                        <span class="logo-text">KATYURA ELITE</span>
+                        <span class="logo-tagline">Luxury Crafted for the Exceptional Woman</span>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="collections.html" class="nav-link">Collections</a></li>
+                    <li><a href="bags.html" class="nav-link">Bags</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="bespoke.html" class="nav-link">Bespoke</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                    <li><a href="account.html" class="nav-link nav-link-cta">My Account</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero contact-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content" data-aos="fade-up">
+            <h1 class="page-hero-title">Contact Us</h1>
+            <p class="page-hero-subtitle">We'd Love to Hear From You</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info Side -->
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+                        <h2 class="section-title">Visit Our Atelier</h2>
+                        <p class="section-subtitle">Experience Luxury in Person</p>
+                    </div>
+
+                    <p style="margin-bottom: 2rem;">
+                        We invite you to visit our flagship atelier to experience the craftsmanship and luxury of
+                        KATYURA ELITE firsthand. Appointments are recommended for personalized attention.
+                    </p>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h4>Address</h4>
+                            <p>123 Luxury Lane, Fashion District<br>New York, NY 10012, USA</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567<br>Mon - Sat: 10am - 7pm</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>concierge@katyuraelite.com<br>press@katyuraelite.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form">
+                        <h3 style="font-family: 'Cormorant Garamond'; margin-bottom: 1.5rem; font-size: 1.5rem;">Send a
+                            Message</h3>
+                        <div style="margin-bottom: 1rem;">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name" required
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ddd;">
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <label>Email</label>
+                            <input type="email" placeholder="Your Email" required
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ddd;">
+                        </div>
+                        <div style="margin-bottom: 1rem;">
+                            <label>Subject</label>
+                            <input type="text" placeholder="Subject"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ddd;">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label>Message</label>
+                            <textarea rows="4" placeholder="How can we help you?"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid #ddd;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-container" data-aos="fade-up">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">About KATYURA ELITE</h3>
+                    <p class="footer-text">
+                        Crafting exceptional couture for the extraordinary woman.
+                        Each piece is a testament to luxury, artistry, and timeless elegance.
+                    </p>
+                    <a href="about.html" class="footer-link">Behind the Scenes <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="bespoke.html">Bespoke Service</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="account.html">My Account</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KATYURA ELITE. All rights reserved. Designed by Yogesh Katyura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

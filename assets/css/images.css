@@ -1,0 +1,155 @@
+/* KATYURA ELITE - Real Images Styles */
+
+/* Hero Section with ASTRA NOIR background */
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)),
+        url('../images/hero_astra_noir_1767861498511.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* Collection Category Images */
+.evening-collection {
+    background-image: url('../images/evening_collection_1767861517394.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.bridal-collection {
+    background-image: url('../images/bridal_collection_1767861535559.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.resort-collection {
+    background-image: url('../images/resort_collection_1767861554630.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* Featured Collection Images */
+.featured-1 {
+    background-image: url('../images/featured_collection_1_1767861577004.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.featured-2 {
+    background-image: url('../images/featured_collection_2_1767861610821.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.featured-3 {
+    background-image: url('../images/featured_collection_3_1767861631032.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.featured-4 {
+    background-image: url('../images/featured_collection_4_1767861649790.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* About Page - Designer Image */
+.designer-img {
+    background-image: url('../images/designer_yogesh_katyura_1767861667273.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* About Page - Atelier Images */
+.atelier-slide-image,
+.story-img {
+    background-image: url('../images/atelier_workspace_1767861688808.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* Collections Page Hero */
+.collections-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+        url('../images/evening_collection_1767861517394.png') !important;
+    background-size: cover !important;
+    background-position: top center !important;
+}
+
+/* About Page Hero */
+.about-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../images/atelier_workspace_1767861688808.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* Bespoke Page Hero */
+.bespoke-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+        url('../images/bridal_collection_1767861535559.png') !important;
+    background-size: cover !important;
+    background-position: top center !important;
+}
+
+/* Contact Page Hero */
+.contact-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../images/hero_astra_noir_1767861498511.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+/* Individual Collection Items */
+.collection-img-midnight {
+    background-image: url('../images/collection_midnight_serenade_1767864314228.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-ethereal {
+    background-image: url('../images/collection_ethereal_dream_1767864334605.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-golden {
+    background-image: url('../images/collection_golden_horizon_1767864357028.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-royal {
+    background-image: url('../images/collection_royal_mystique_1767864418709.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-champagne {
+    background-image: url('../images/collection_champagne_elegance_1767864440996.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-ocean {
+    background-image: url('../images/collection_ocean_breeze_1767864460468.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-crimson {
+    background-image: url('../images/collection_crimson_passion_1767864478085.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-winter {
+    background-image: url('../images/collection_winter_romance_1767864499951.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.collection-img-coral {
+    background-image: url('../images/resort_collection_1767861554630.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bespoke Couture - KATYURA ELITE | Custom Luxury Design</title>
+    <meta name="description"
+        content="Experience the pinnacle of luxury with KATYURA ELITE's bespoke couture service. One-of-a-kind designs, tailored exclusively for you.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/about.css"> <!-- Reuse about styles for layout -->
+    <link rel="stylesheet" href="assets/css/images.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Flatpickr Calendar -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+    <style>
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .process-card {
+            background: #fff;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .process-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .process-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            color: #c9a96e;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .inquiry-form {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #f9f9f9;
+            padding: 3rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            background: #fff;
+            font-family: 'Montserrat', sans-serif;
+            transition: border-color 0.3s ease;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #c9a96e;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo" data-aos="fade-down">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="KATYURA ELITE">
+                    <div class="logo-details">
+                        <span class="logo-text">KATYURA ELITE</span>
+                        <span class="logo-tagline">Luxury Crafted for the Exceptional Woman</span>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="collections.html" class="nav-link">Collections</a></li>
+                    <li><a href="bags.html" class="nav-link">Bags</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="bespoke.html" class="nav-link active">Bespoke</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="account.html" class="nav-link nav-link-cta">My Account</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero bespoke-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content" data-aos="fade-up">
+            <h1 class="page-hero-title">Bespoke Couture</h1>
+            <p class="page-hero-subtitle">Your Vision, Artfully Realized</p>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="section">
+        <div class="container text-center">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">The Art of Customization</h2>
+                <div class="designer-divider" style="margin: 1.5rem auto;"></div>
+                <p class="section-subtitle">Experience the ultimate luxury of a garment made exclusively for you.</p>
+                <p style="max-width: 800px; margin: 2rem auto; font-size: 1.1rem; line-height: 1.8;">
+                    Our bespoke service is valid for those who seek individuality and perfection.
+                    From the initial consultation to the final fitting, every step is a collaborative journey
+                    between you and our master artisans to create a masterpiece that reflects your unique style and
+                    personality.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" style="background-color: #fafafa;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">The Process</h2>
+                <p class="section-subtitle">Journey to Perfection</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-card" data-aos="fade-up" data-aos-delay="100">
+                    <span class="process-number">01</span>
+                    <h3>Consultation</h3>
+                    <p>Meeting with Yogesh Katyura to discuss your vision, style preferences, and occasion.</p>
+                </div>
+                <div class="process-card" data-aos="fade-up" data-aos-delay="200">
+                    <span class="process-number">02</span>
+                    <h3>Design & Sketch</h3>
+                    <p>Creation of exclusive sketches and selection of premium fabrics and embellishments.</p>
+                </div>
+                <div class="process-card" data-aos="fade-up" data-aos-delay="300">
+                    <span class="process-number">03</span>
+                    <h3>Toile Fitting</h3>
+                    <p>A mock-up fitting to perfect the silhouette structure and fit before cutting the real fabric.</p>
+                </div>
+                <div class="process-card" data-aos="fade-up" data-aos-delay="400">
+                    <span class="process-number">04</span>
+                    <h3>Creation</h3>
+                    <p>Meticulous handcrafted production in our atelier, involving embroidery and sewing.</p>
+                </div>
+                <div class="process-card" data-aos="fade-up" data-aos-delay="500">
+                    <span class="process-number">05</span>
+                    <h3>Final Fitting</h3>
+                    <p>Final adjustments to ensure the garment fits flawlessly and moves beautifully.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Form -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Request a Consultation</h2>
+                <p class="section-subtitle">Begin Your Journey</p>
+            </div>
+
+            <form class="inquiry-form" id="bespokeForm" data-aos="fade-up">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="occasion">Type of Occasion</label>
+                    <select id="occasion" name="occasion">
+                        <option value="">Select an occasion</option>
+                        <option value="bridal">Wedding (Bridal)</option>
+                        <option value="gala">Gala / Red Carpet</option>
+                        <option value="cocktail">Cocktail / Party</option>
+                        <option value="corporate">Corporate Event</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="preferredDate">Preferred Consultation Date *</label>
+                    <input type="text" id="preferredDate" name="preferredDate" placeholder="Select a date" required>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Additional Details</label>
+                    <textarea id="notes" name="notes" rows="5"
+                        placeholder="Tell us about your vision, style preferences, color palette, or any specific requirements..."></textarea>
+                </div>
+
+                <div id="formMessage" style="margin-bottom: 1rem; padding: 1rem; border-radius: 4px; display: none;">
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    <span id="submitText">Submit Request</span>
+                    <span id="submitLoader" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i> Sending...
+                    </span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">About KATYURA ELITE</h3>
+                    <p class="footer-text">
+                        Crafting exceptional couture for the extraordinary woman.
+                        Each piece is a testament to luxury, artistry, and timeless elegance.
+                    </p>
+                    <a href="about.html" class="footer-link">Behind the Scenes <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="bespoke.html">Bespoke Service</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="account.html">My Account</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KATYURA ELITE. All rights reserved. Designed by Yogesh Katyura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        // Initialize calendar picker
+        flatpickr("#preferredDate", {
+            minDate: "today",
+            dateFormat: "F j, Y",
+            disable: [
+                function (date) {
+                    // Disable Sundays (0 = Sunday)
+                    return (date.getDay() === 0);
+                }
+            ],
+            locale: {
+                firstDayOfWeek: 1 // Start week on Monday
+            }
+        });
+
+        // Form submission handler
+        document.getElementById('bespokeForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const submitText = document.getElementById('submitText');
+            const submitLoader = document.getElementById('submitLoader');
+            const formMessage = document.getElementById('formMessage');
+
+            // Show loader
+            submitText.style.display = 'none';
+            submitLoader.style.display = 'inline';
+            submitBtn.disabled = true;
+
+            // Collect form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                occasion: document.getElementById('occasion').value,
+                preferredDate: document.getElementById('preferredDate').value,
+                notes: document.getElementById('notes').value,
+                timestamp: new Date().toISOString()
+            };
+
+            // Simulate form submission (in production, this would send to your backend)
+            setTimeout(() => {
+                // Log to console (in production, send to backend/email service)
+                console.log('Bespoke Consultation Request:', formData);
+
+                // Show success message
+                formMessage.style.display = 'block';
+                formMessage.style.backgroundColor = '#d4edda';
+                formMessage.style.color = '#155724';
+                formMessage.style.border = '1px solid #c3e6cb';
+                formMessage.innerHTML = `
+                    <i class="fas fa-check-circle"></i>
+                    <strong>Thank you for your interest!</strong><br>
+                    Your consultation request has been received. Our team will contact you within 24 hours to confirm your appointment.
+                `;
+
+                // Reset form
+                this.reset();
+
+                // Reset button
+                submitText.style.display = 'inline';
+                submitLoader.style.display = 'none';
+                submitBtn.disabled = false;
+
+                // Scroll to message
+                formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                // TODO: In production, integrate with:
+                // - FormSubmit.co (free email service)
+                // - EmailJS
+                // - Your own backend API
+                // - WordPress REST API endpoint
+
+            }, 1500);
+        });
+    </script>
+</body>
+
+</html>

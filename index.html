@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KATYURA ELITE - Luxury Crafted for the Exceptional Woman</title>
+    <meta name="description"
+        content="Discover exclusive, handcrafted women's couture collections and bespoke designs. KATYURA ELITE - Where celestial elegance meets limitless luxury.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper Slider -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/images.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo" data-aos="fade-down">
+                <a href="index.html">
+                    <img src="assets/images/logo.png" alt="KATYURA ELITE">
+                    <div class="logo-details">
+                        <span class="logo-text">KATYURA ELITE</span>
+                        <span class="logo-tagline">Luxury Crafted for the Exceptional Woman</span>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="collections.html" class="nav-link">Collections</a></li>
+                    <li><a href="bags.html" class="nav-link">Bags</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="bespoke.html" class="nav-link">Bespoke</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="account.html" class="nav-link nav-link-cta">My Account</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider-section">
+        <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1: ASTRA NOIR -->
+                <div class="swiper-slide">
+                    <div class="hero-slide"
+                        style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url('assets/images/hero_astra_noir_1767861498511.png');">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <h1 class="hero-subtitle">Introducing</h1>
+                            <h2 class="hero-title">ASTRA NOIR</h2>
+                            <p class="hero-description">Celestial Elegance. Limitless Luxury.</p>
+                            <a href="collections.html" class="btn btn-primary">Discover The Collection</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Bridal Collection -->
+                <div class="swiper-slide">
+                    <div class="hero-slide"
+                        style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url('assets/images/bridal_collection_1767861535559.png');">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <h1 class="hero-subtitle">Discover</h1>
+                            <h2 class="hero-title">BRIDAL ELEGANCE</h2>
+                            <p class="hero-description">Your Dream Wedding, Perfectly Designed.</p>
+                            <a href="collections.html?category=bridal" class="btn btn-primary">View Bridal
+                                Collection</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Evening Collection -->
+                <div class="swiper-slide">
+                    <div class="hero-slide"
+                        style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url('assets/images/evening_collection_1767861517394.png');">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <h1 class="hero-subtitle">Experience</h1>
+                            <h2 class="hero-title">EVENING GLAMOUR</h2>
+                            <p class="hero-description">Timeless Sophistication for Unforgettable Nights.</p>
+                            <a href="collections.html?category=evening" class="btn btn-primary">View Evening
+                                Collection</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Resort Collection -->
+                <div class="swiper-slide">
+                    <div class="hero-slide"
+                        style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url('assets/images/resort_collection_1767861554630.png');">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-content">
+                            <h1 class="hero-subtitle">Explore</h1>
+                            <h2 class="hero-title">RESORT COLLECTION</h2>
+                            <p class="hero-description">Effortless Elegance for Luxury Escapes.</p>
+                            <a href="collections.html?category=resort" class="btn btn-primary">View Resort
+                                Collection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <div class="swiper-button-next hero-nav-next"></div>
+            <div class="swiper-button-prev hero-nav-prev"></div>
+
+            <!-- Pagination -->
+            <div class="swiper-pagination hero-pagination"></div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Signature Couture Section -->
+    <section class="signature-couture section" id="signature">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Signature Couture</h2>
+                <p class="section-subtitle">Handcrafted Excellence in Every Stitch</p>
+            </div>
+
+            <div class="couture-grid">
+                <!-- Evening Collection -->
+                <div class="couture-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="couture-image-wrapper">
+                        <div class="couture-image evening-collection"></div>
+                        <div class="couture-overlay">
+                            <h3 class="couture-title">Evening Collection</h3>
+                            <p class="couture-description">Timeless sophistication for unforgettable nights</p>
+                            <a href="collections.html?category=evening" class="btn btn-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bridal Collection -->
+                <div class="couture-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="couture-image-wrapper">
+                        <div class="couture-image bridal-collection"></div>
+                        <div class="couture-overlay">
+                            <h3 class="couture-title">Bridal Collection</h3>
+                            <p class="couture-description">Your dream wedding, perfectly designed</p>
+                            <a href="collections.html?category=bridal" class="btn btn-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resort Collection -->
+                <div class="couture-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="couture-image-wrapper">
+                        <div class="couture-image resort-collection"></div>
+                        <div class="couture-overlay">
+                            <h3 class="couture-title">Resort Collection</h3>
+                            <p class="couture-description">Effortless elegance for luxury escapes</p>
+                            <a href="collections.html?category=resort" class="btn btn-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Essence Section -->
+    <section class="brand-essence section" id="brand-essence">
+        <div class="brand-essence-overlay"></div>
+        <div class="container">
+            <div class="brand-essence-content" data-aos="fade-up">
+                <h2 class="brand-essence-title">The Essence of KATYURA ELITE</h2>
+                <div class="brand-essence-divider"></div>
+                <p class="brand-essence-subtitle">Luxury. Exclusivity. Artistry.</p>
+                <p class="brand-essence-description">
+                    Each piece is a masterwork of couture craftsmanship, designed by Yogesh Katyura
+                    to celebrate the exceptional woman who demands nothing less than perfection.
+                </p>
+                <a href="about.html" class="btn btn-light">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Collections Section -->
+    <section class="featured-collections section" id="featured">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured Collections</h2>
+                <p class="section-subtitle">Latest Masterpieces from Our Atelier</p>
+            </div>
+
+            <div class="featured-grid">
+                <!-- Collection Item 1 -->
+                <div class="featured-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="featured-image-wrapper">
+                        <div class="featured-image featured-1"></div>
+                        <div class="featured-badge">Limited Edition</div>
+                    </div>
+                    <div class="featured-info">
+                        <h3 class="featured-title">Midnight Serenade</h3>
+                        <p class="featured-category">Evening Collection</p>
+                        <div class="featured-actions">
+                            <button class="btn-icon" onclick="openLightbox(0)">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                            <a href="collections.html" class="btn btn-text">View Collection</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 2 -->
+                <div class="featured-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="featured-image-wrapper">
+                        <div class="featured-image featured-2"></div>
+                    </div>
+                    <div class="featured-info">
+                        <h3 class="featured-title">Ethereal Dream</h3>
+                        <p class="featured-category">Bridal Collection</p>
+                        <div class="featured-actions">
+                            <button class="btn-icon" onclick="openLightbox(1)">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                            <a href="collections.html" class="btn btn-text">View Collection</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 3 -->
+                <div class="featured-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="featured-image-wrapper">
+                        <div class="featured-image featured-3"></div>
+                        <div class="featured-badge">New Arrival</div>
+                    </div>
+                    <div class="featured-info">
+                        <h3 class="featured-title">Golden Horizon</h3>
+                        <p class="featured-category">Resort Collection</p>
+                        <div class="featured-actions">
+                            <button class="btn-icon" onclick="openLightbox(2)">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                            <a href="collections.html" class="btn btn-text">View Collection</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collection Item 4 -->
+                <div class="featured-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="featured-image-wrapper">
+                        <div class="featured-image featured-4"></div>
+                    </div>
+                    <div class="featured-info">
+                        <h3 class="featured-title">Royal Mystique</h3>
+                        <p class="featured-category">Evening Collection</p>
+                        <div class="featured-actions">
+                            <button class="btn-icon" onclick="openLightbox(3)">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                            <a href="collections.html" class="btn btn-text">View Collection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter section" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content" data-aos="fade-up">
+                <h2 class="newsletter-title">Join Our Exclusive Circle</h2>
+                <p class="newsletter-subtitle">Be the first to discover new collections and receive private invitations
+                </p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" class="newsletter-input" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section" data-aos="fade-up">
+                    <h3 class="footer-title">About KATYURA ELITE</h3>
+                    <p class="footer-text">
+                        Crafting exceptional couture for the extraordinary woman.
+                        Each piece is a testament to luxury, artistry, and timeless elegance.
+                    </p>
+                    <a href="about.html" class="footer-link">Behind the Scenes <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="bespoke.html">Bespoke Service</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="account.html">My Account</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Pinterest">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KATYURA ELITE. All rights reserved. Designed by Yogesh Katyura.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-overlay" onclick="closeLightbox()"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-prev" onclick="prevImage()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <img src="" alt="Collection Image" class="lightbox-image" id="lightbox-image">
+            <button class="lightbox-next" onclick="nextImage()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
