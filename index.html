@@ -23,6 +23,10 @@
 
     <!-- Custom Styles -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/enhancements.css">
+    <link rel="stylesheet" href="assets/css/product-carousel.css">
+    <link rel="stylesheet" href="assets/css/product-images.css">
+    <link rel="stylesheet" href="assets/css/product-modal.css">
     <link rel="stylesheet" href="assets/css/images.css">
 
     <!-- Font Awesome -->
@@ -30,6 +34,30 @@
 </head>
 
 <body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-bar-content">
+            <div class="announcement-item">
+                <span>✨ Free Shipping on Orders Above ₹25,000</span>
+            </div>
+            <div class="announcement-item">
+                <span>🎁 Flat ₹2,000 Off on Orders Above ₹25,000</span>
+            </div>
+            <div class="announcement-item">
+                <span>💎 Flat ₹4,000 Off on Orders Above ₹40,000</span>
+            </div>
+            <div class="announcement-item">
+                <span>✨ Free Shipping on Orders Above ₹25,000</span>
+            </div>
+            <div class="announcement-item">
+                <span>🎁 Flat ₹2,000 Off on Orders Above ₹25,000</span>
+            </div>
+            <div class="announcement-item">
+                <span>💎 Flat ₹4,000 Off on Orders Above ₹40,000</span>
+            </div>
+        </div>
+    </div>
+
     <!-- Header -->
     <header class="header" id="header">
         <div class="header-container">
@@ -51,9 +79,25 @@
                     <li><a href="about.html" class="nav-link">About</a></li>
                     <li><a href="bespoke.html" class="nav-link">Bespoke</a></li>
                     <li><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li><a href="account.html" class="nav-link nav-link-cta">My Account</a></li>
                 </ul>
             </nav>
+
+            <div class="header-utilities">
+                <div class="utility-icon" title="Search">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="utility-icon" title="Wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge">0</span>
+                </div>
+                <a href="account.html" class="utility-icon" title="My Account">
+                    <i class="fas fa-user"></i>
+                </a>
+                <div class="utility-icon" title="Shopping Bag">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge">0</span>
+                </div>
+            </div>
 
             <div class="nav-toggle" id="nav-toggle">
                 <i class="fas fa-bars"></i>
@@ -188,6 +232,187 @@
         </div>
     </section>
 
+    <!-- Product Carousel Section - NEW ARRIVALS -->
+    <section class="product-carousel-section" id="new-arrivals">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="carousel-header" data-aos="fade-up">
+                <h2 class="carousel-title">New Arrivals</h2>
+                <p class="carousel-subtitle">Discover Our Latest Collection</p>
+            </div>
+
+            <!-- Carousel Wrapper -->
+            <div class="product-carousel-wrapper">
+                <!-- Previous Arrow -->
+                <div class="carousel-nav carousel-nav-prev" onclick="scrollCarousel('left')">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+
+                <!-- Product Carousel -->
+                <div class="product-carousel" id="productCarousel">
+
+                    <!-- Product Card 1 -->
+                    <div class="carousel-product-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="carousel-product-image product-ivory-kurta">
+                            <div class="featured-tag">Featured</div>
+                            <div class="carousel-badge">20% off</div>
+                        </div>
+                        <div class="carousel-product-info">
+                            <div class="carousel-product-category">Evening Collection</div>
+                            <h3 class="carousel-product-name">Ivory Embroidered Kurta Set with Palazzo</h3>
+                            <div class="carousel-product-price">
+                                <span class="carousel-price-current">₹24,000</span>
+                                <span class="carousel-price-original">₹30,000</span>
+                                <span class="carousel-discount">20% off</span>
+                            </div>
+                            <div class="carousel-actions">
+                                <button class="carousel-btn carousel-btn-primary">
+                                    <i class="fas fa-shopping-bag"></i> Add to Bag
+                                </button>
+                                <button class="carousel-btn carousel-btn-secondary">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="carousel-product-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="carousel-product-image product-pink-lehenga">
+                            <div class="carousel-badge badge-new">New</div>
+                        </div>
+                        <div class="carousel-product-info">
+                            <div class="carousel-product-category">Bridal Collection</div>
+                            <h3 class="carousel-product-name">Rose Pink Designer Lehenga with Heavy Embroidery</h3>
+                            <div class="carousel-product-price">
+                                <span class="carousel-price-current">₹95,000</span>
+                                <span class="carousel-price-original">₹120,000</span>
+                                <span class="carousel-discount">21% off</span>
+                            </div>
+                            <div class="carousel-actions">
+                                <button class="carousel-btn carousel-btn-primary">
+                                    <i class="fas fa-shopping-bag"></i> Add to Bag
+                                </button>
+                                <button class="carousel-btn carousel-btn-secondary">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="carousel-product-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="carousel-product-image product-hotpink-kurta">
+                            <div class="carousel-badge">15% off</div>
+                        </div>
+                        <div class="carousel-product-info">
+                            <div class="carousel-product-category">Festive Collection</div>
+                            <h3 class="carousel-product-name">Hot Pink Embellished Short Kurta with Palazzo</h3>
+                            <div class="carousel-product-price">
+                                <span class="carousel-price-current">₹14,400</span>
+                                <span class="carousel-price-original">₹18,000</span>
+                                <span class="carousel-discount">15% off</span>
+                            </div>
+                            <div class="carousel-actions">
+                                <button class="carousel-btn carousel-btn-primary">
+                                    <i class="fas fa-shopping-bag"></i> Add to Bag
+                                </button>
+                                <button class="carousel-btn carousel-btn-secondary">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="carousel-product-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="carousel-product-image product-mustard-outfit">
+                            <div class="carousel-badge badge-new">New</div>
+                        </div>
+                        <div class="carousel-product-info">
+                            <div class="carousel-product-category">Luxury Collection</div>
+                            <h3 class="carousel-product-name">Mustard Velvet Kurta with Intricate Embroidery</h3>
+                            <div class="carousel-product-price">
+                                <span class="carousel-price-current">₹32,000</span>
+                            </div>
+                            <div class="carousel-actions">
+                                <button class="carousel-btn carousel-btn-primary">
+                                    <i class="fas fa-shopping-bag"></i> Add to Bag
+                                </button>
+                                <button class="carousel-btn carousel-btn-secondary">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="carousel-product-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="carousel-product-image product-green-anarkali">
+                            <div class="carousel-badge">20% off</div>
+                        </div>
+                        <div class="carousel-product-info">
+                            <div class="carousel-product-category">Party Wear</div>
+                            <h3 class="carousel-product-name">Emerald Green Embroidered Anarkali Suit</h3>
+                            <div class="carousel-product-price">
+                                <span class="carousel-price-current">₹28,000</span>
+                                <span class="carousel-price-original">₹35,000</span>
+                                <span class="carousel-discount">20% off</span>
+                            </div>
+                            <div class="carousel-actions">
+                                <button class="carousel-btn carousel-btn-primary">
+                                    <i class="fas fa-shopping-bag"></i> Add to Bag
+                                </button>
+                                <button class="carousel-btn carousel-btn-secondary">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="carousel-product-card" data-aos="fade-up" data-aos-delay="600">
+                        <div class="carousel-product-image product-navy-sharara">
+                            <div class="featured-tag">Featured</div>
+                            <div class="carousel-badge">18% off</div>
+                        </div>
+                        <div class="carousel-product-info">
+                            <div class="carousel-product-category">Wedding Collection</div>
+                            <h3 class="carousel-product-name">Navy Blue Embroidered Sharara Suit</h3>
+                            <div class="carousel-product-price">
+                                <span class="carousel-price-current">₹24,600</span>
+                                <span class="carousel-price-original">₹30,000</span>
+                                <span class="carousel-discount">18% off</span>
+                            </div>
+                            <div class="carousel-actions">
+                                <button class="carousel-btn carousel-btn-primary">
+                                    <i class="fas fa-shopping-bag"></i> Add to Bag
+                                </button>
+                                <button class="carousel-btn carousel-btn-secondary">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Next Arrow -->
+                <div class="carousel-nav carousel-nav-next" onclick="scrollCarousel('right')">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </div>
+
+            <!-- View All Button -->
+            <div class="carousel-view-all" data-aos="fade-up">
+                <a href="collections.html" class="view-all-btn">
+                    View All Products
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- Brand Essence Section -->
     <section class="brand-essence section" id="brand-essence">
         <div class="brand-essence-overlay"></div>
@@ -302,6 +527,16 @@
         </div>
     </section>
 
+    <!-- Sticky Contact Buttons -->
+    <div class="sticky-contact">
+        <a href="https://wa.me/919XXXXXXXXX" target="_blank" class="contact-btn whatsapp-btn" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <div class="contact-btn rewards-btn" title="Rewards & Offers">
+            <i class="fas fa-gift"></i>
+        </div>
+    </div>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
@@ -365,10 +600,88 @@
         </div>
     </div>
 
+    <!-- Product Detail Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="product-modal-container">
+            <!-- Close Button -->
+            <div class="product-modal-close" onclick="closeProductModal()">
+                <i class="fas fa-times"></i>
+            </div>
+
+            <!-- Modal Content -->
+            <div class="product-modal-content">
+                <!-- Product Image -->
+                <div class="product-modal-image">
+                    <img id="modalProductImage" src="" alt="Product">
+                    <div class="product-modal-badges" id="modalBadges">
+                        <!-- Badges will be inserted here -->
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-modal-info">
+                    <div class="product-modal-category" id="modalProductCategory">Evening Collection</div>
+                    <h2 class="product-modal-title" id="modalProductName">Product Name</h2>
+
+                    <!-- Price -->
+                    <div class="product-modal-price">
+                        <span class="modal-price-current" id="modalPriceCurrent">₹24,000</span>
+                        <span class="modal-price-original" id="modalPriceOriginal">₹30,000</span>
+                        <span class="modal-discount-badge" id="modalDiscountBadge">20% OFF</span>
+                    </div>
+
+                    <!-- Description -->
+                    <p class="product-modal-description" id="modalProductDescription">
+                        Product description will appear here.
+                    </p>
+
+                    <!-- Features -->
+                    <div class="product-modal-features">
+                        <h3 class="features-title">Product Features</h3>
+                        <ul class="features-list" id="modalFeaturesList">
+                            <!-- Features will be inserted here -->
+                        </ul>
+                    </div>
+
+                    <!-- Size Selection -->
+                    <div class="size-selection">
+                        <div class="size-title">Select Size:</div>
+                        <div class="size-options">
+                            <button class="size-option" onclick="selectSize(this)">XS</button>
+                            <button class="size-option" onclick="selectSize(this)">S</button>
+                            <button class="size-option selected" onclick="selectSize(this)">M</button>
+                            <button class="size-option" onclick="selectSize(this)">L</button>
+                            <button class="size-option" onclick="selectSize(this)">XL</button>
+                            <button class="size-option" onclick="selectSize(this)">XXL</button>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="product-modal-actions">
+                        <button class="modal-btn modal-btn-bag" onclick="addToBag()">
+                            <i class="fas fa-shopping-bag"></i>
+                            Add to Bag
+                        </button>
+                        <button class="modal-btn modal-btn-wishlist" onclick="addToWishlist()">
+                            <i class="fas fa-heart"></i>
+                            Wishlist
+                        </button>
+                    </div>
+
+                    <!-- Product Details -->
+                    <div class="product-details-tabs" id="modalDetails">
+                        <!-- Details will be inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/product-modal.js"></script>
 </body>
 
 </html>

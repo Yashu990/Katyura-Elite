@@ -528,3 +528,56 @@ window.closeLightbox = closeLightbox;
 window.prevImage = prevImage;
 window.nextImage = nextImage;
 window.showNotification = showNotification;
+
+// ============ PRODUCT CAROUSEL SCROLL ============
+function scrollCarousel(direction) {
+    const carousel = document.getElementById('productCarousel');
+    if (!carousel) return;
+    
+    const scrollAmount = 340; // Card width + gap
+    
+    if (direction === 'left') {
+        carousel.scrollBy({
+            left: -scrollAmount,
+            behavior: 'smooth'
+        });
+    } else {
+        carousel.scrollBy({
+            left: scrollAmount,
+            behavior: 'smooth'
+        });
+    }
+}
+
+// Initialize carousel arrow visibility
+function initCarouselArrows() {
+    const carousel = document.getElementById('productCarousel');
+    const prevBtn = document.querySelector('.carousel-nav-prev');
+    const nextBtn = document.querySelector('.carousel-nav-next');
+    
+    if (!carousel || !prevBtn || !nextBtn) return;
+    
+    function updateArrowVisibility() {
+        if (carousel.scrollLeft <= 0) {
+            prevBtn.style.opacity = '0.3';
+            prevBtn.style.pointerEvents = 'none';
+        } else {
+            prevBtn.style.opacity = '1';
+            prevBtn.style.pointerEvents = 'all';
+        }
+        
+        if (carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 10) {
+            nextBtn.style.opacity = '0.3';
+            nextBtn.style.pointerEvents = 'none';
+        } else {
+            nextBtn.style.opacity = '1';
+            nextBtn.style.pointerEvents = 'all';
+        }
+    }
+    
+    carousel.addEventListener('scroll', updateArrowVisibility);
+    updateArrowVisibility();
+}
+
+setTimeout(initCarouselArrows, 500);
+window.scrollCarousel = scrollCarousel;
