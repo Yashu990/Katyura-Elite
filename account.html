@@ -25,6 +25,419 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Enhanced Account Page Styles */
+        .auth-wrapper {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 60px;
+            background: linear-gradient(135deg, #ffffff 0%, #faf8f5 100%);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(201, 169, 110, 0.15);
+        }
+
+        .auth-column {
+            min-width: 400px;
+        }
+
+        .auth-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            font-weight: 600;
+            color: #c9a96e;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .auth-subtitle {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 35px;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .auth-form {
+            margin-top: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e8e8e8;
+            border-radius: 10px;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #c9a96e;
+            box-shadow: 0 0 0 4px rgba(201, 169, 110, 0.1);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .auth-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .auth-divider::before {
+            content: '';
+            position: absolute;
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(180deg, #c9a96e 0%, #8B7355 100%);
+            opacity: 0.3;
+        }
+
+        .auth-divider span {
+            background: white;
+            padding: 20px;
+            border-radius: 50%;
+            color: #c9a96e;
+            font-weight: 600;
+            font-size: 14px;
+            z-index: 1;
+            box-shadow: 0 4px 15px rgba(201, 169, 110, 0.2);
+        }
+
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .forgot-password {
+            font-size: 14px;
+            color: #c9a96e;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .forgot-password:hover {
+            color: #8B7355;
+        }
+
+        .btn {
+            padding: 16px 32px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #c9a96e 0%, #8B7355 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(201, 169, 110, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #c9a96e;
+            border: 2px solid #c9a96e;
+        }
+
+        .btn-secondary:hover {
+            background: #c9a96e;
+            color: white;
+        }
+
+        .btn-block {
+            width: 100%;
+        }
+
+        .benefits-list {
+            background: linear-gradient(135deg, #f9f6f1 0%, #fff8f0 100%);
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            border-left: 4px solid #c9a96e;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .benefit-item i {
+            color: #c9a96e;
+            font-size: 16px;
+        }
+
+        /* Dashboard Styles */
+        .dashboard-wrapper {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 40px;
+            max-width: 1400px;
+            margin: 60px auto;
+            min-height: 600px;
+        }
+
+        .dashboard-sidebar {
+            background: linear-gradient(135deg, #ffffff 0%, #faf8f5 100%);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(201, 169, 110, 0.1);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .user-profile-summary {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+            margin-bottom: 25px;
+        }
+
+        .user-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #c9a96e 0%, #8B7355 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: 600;
+            margin: 0 auto 15px;
+            box-shadow: 0 8px 25px rgba(201, 169, 110, 0.3);
+        }
+
+        .user-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            color: #333;
+            margin: 10px 0 5px;
+        }
+
+        .member-since {
+            font-size: 13px;
+            color: #999;
+        }
+
+        .dashboard-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .dash-nav-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 20px;
+            background: transparent;
+            border: none;
+            border-radius: 12px;
+            font-size: 15px;
+            color: #666;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: left;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .dash-nav-link i {
+            width: 20px;
+            text-align: center;
+        }
+
+        .dash-nav-link:hover,
+        .dash-nav-link.active {
+            background: linear-gradient(135deg, #c9a96e 0%, #8B7355 100%);
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .logout-btn {
+            margin-top: 15px;
+            border-top: 2px solid #f0f0f0;
+            padding-top: 20px !important;
+            color: #d9534f;
+        }
+
+        .logout-btn:hover {
+            background: #d9534f !important;
+        }
+
+        .dashboard-content {
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .tab-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 40px;
+            color: #333;
+            margin-bottom: 35px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #f0f0f0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #faf8f5 0%, #fff8f0 100%);
+            padding: 30px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-left: 4px solid #c9a96e;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(201, 169, 110, 0.2);
+        }
+
+        .stat-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #c9a96e 0%, #8B7355 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .stat-value {
+            display: block;
+            font-size: 32px;
+            font-weight: 700;
+            color: #c9a96e;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .section-heading {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .profile-form {
+            max-width: 700px;
+        }
+
+        .section-subheading {
+            font-size: 22px;
+            color: #c9a96e;
+            margin: 40px 0 20px;
+            padding-top: 30px;
+            border-top: 2px solid #f0f0f0;
+        }
+
+        @media (max-width: 1024px) {
+            .auth-wrapper {
+                grid-template-columns: 1fr;
+                padding: 40px 30px;
+            }
+
+            .auth-divider {
+                display: none;
+            }
+
+            .auth-column {
+                min-width: auto;
+            }
+
+            .dashboard-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .dashboard-sidebar {
+                position: relative;
+                top: 0;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -76,16 +489,18 @@
             <div class="auth-wrapper" id="auth-section">
                 <!-- Login Column -->
                 <div class="auth-column" data-aos="fade-right">
-                    <h2 class="auth-title">Login</h2>
-                    <p class="auth-subtitle">Welcome back to your refined experience.</p>
+                    <h2 class="auth-title">Welcome Back</h2>
+                    <p class="auth-subtitle">Sign in to continue your refined experience</p>
                     <form class="auth-form" onsubmit="event.preventDefault(); loginDemo();">
                         <div class="form-group">
                             <label for="login-email">Email Address</label>
-                            <input type="email" id="login-email" class="form-control" placeholder="your@email.com">
+                            <input type="email" id="login-email" class="form-control" placeholder="your@email.com"
+                                required>
                         </div>
                         <div class="form-group">
                             <label for="login-password">Password</label>
-                            <input type="password" id="login-password" class="form-control" placeholder="••••••••">
+                            <input type="password" id="login-password" class="form-control" placeholder="••••••••"
+                                required>
                         </div>
                         <div class="form-actions">
                             <div class="remember-me">
@@ -105,26 +520,51 @@
 
                 <!-- Register Column -->
                 <div class="auth-column" data-aos="fade-left">
-                    <h2 class="auth-title">Register</h2>
-                    <p class="auth-subtitle">Create an account to enjoy exclusive benefits.</p>
+                    <h2 class="auth-title">Join KATYURA ELITE</h2>
+                    <p class="auth-subtitle">Create an account to unlock exclusive privileges</p>
                     <div class="benefits-list">
                         <div class="benefit-item">
-                            <i class="fas fa-check"></i>
-                            <span>Priority access to new collections</span>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Early access to new collections</span>
                         </div>
                         <div class="benefit-item">
-                            <i class="fas fa-check"></i>
-                            <span>Schedule bespoke consultations easily</span>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Personalized bespoke consultations</span>
                         </div>
                         <div class="benefit-item">
-                            <i class="fas fa-check"></i>
-                            <span>Track your orders and history</span>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Exclusive member-only events</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Special offers & priority service</span>
                         </div>
                     </div>
                     <form class="auth-form" onsubmit="event.preventDefault(); loginDemo();">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="reg-first-name">First Name</label>
+                                <input type="text" id="reg-first-name" class="form-control" placeholder="Jane" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="reg-last-name">Last Name</label>
+                                <input type="text" id="reg-last-name" class="form-control" placeholder="Doe" required>
+                            </div>
+                        </div>
                         <div class="form-group">
                             <label for="reg-email">Email Address</label>
-                            <input type="email" id="reg-email" class="form-control" placeholder="your@email.com">
+                            <input type="email" id="reg-email" class="form-control" placeholder="your@email.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-password">Password</label>
+                            <input type="password" id="reg-password" class="form-control"
+                                placeholder="Create a strong password" required minlength="8">
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-confirm-password">Confirm Password</label>
+                            <input type="password" id="reg-confirm-password" class="form-control"
+                                placeholder="Re-enter password" required>
                         </div>
                         <button type="submit" class="btn btn-secondary btn-block">Create Account</button>
                     </form>
@@ -135,10 +575,10 @@
             <div class="dashboard-wrapper" id="dashboard-section" style="display: none;">
 
                 <!-- Sidebar Navigation -->
-                <div class="dashboard-sidebar">
+                <div class="dashboard-sidebar" data-aos="fade-right">
                     <div class="user-profile-summary">
                         <div class="user-avatar">
-                            <span>JD</span> <!-- Initials -->
+                            <span>JD</span>
                         </div>
                         <div class="user-info">
                             <h3 class="user-name">Jane Doe</h3>
@@ -146,17 +586,17 @@
                         </div>
                     </div>
                     <nav class="dashboard-nav">
-                        <button class="dash-nav-link active" onclick="switchTab('dashboard')">
+                        <button class="dash-nav-link active" onclick="switchTab('dashboard', event)">
                             <i class="fas fa-home"></i> Dashboard
                         </button>
-                        <button class="dash-nav-link" onclick="switchTab('appointments')">
-                            <i class="fas fa-calendar-alt"></i> Book Appointment
+                        <button class="dash-nav-link" onclick="switchTab('appointments', event)">
+                            <i class="fas fa-calendar-alt"></i> Appointments
                         </button>
-                        <button class="dash-nav-link" onclick="switchTab('orders')">
-                            <i class="fas fa-shopping-bag"></i> Orders / Collections
+                        <button class="dash-nav-link" onclick="switchTab('orders', event)">
+                            <i class="fas fa-shopping-bag"></i> Order History
                         </button>
-                        <button class="dash-nav-link" onclick="switchTab('profile')">
-                            <i class="fas fa-user-edit"></i> Profile
+                        <button class="dash-nav-link" onclick="switchTab('profile', event)">
+                            <i class="fas fa-user-edit"></i> Profile Settings
                         </button>
                         <button class="dash-nav-link logout-btn" onclick="logoutDemo()">
                             <i class="fas fa-sign-out-alt"></i> Logout
@@ -165,7 +605,7 @@
                 </div>
 
                 <!-- Dashboard Content Area -->
-                <div class="dashboard-content">
+                <div class="dashboard-content" data-aos="fade-left">
 
                     <!-- TAB 1: Dashboard Home -->
                     <div class="tab-content active" id="tab-dashboard">
@@ -182,7 +622,7 @@
                                 <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
                                 <div class="stat-details">
                                     <span class="stat-value">1</span>
-                                    <span class="stat-label">Upcoming Appointment</span>
+                                    <span class="stat-label">Upcoming Appointments</span>
                                 </div>
                             </div>
                             <div class="stat-card">
@@ -199,7 +639,7 @@
                             <div class="activity-list">
                                 <div class="activity-item">
                                     <div class="activity-date">Oct 24, 2025</div>
-                                    <div class="activity-desc">Scheduled a bespoke consultation for <span
+                                    <div class="activity-desc">Scheduled bespoke consultation for <span
                                             class="highlight">Nov 05, 2025</span></div>
                                     <div class="activity-status pending">Upcoming</div>
                                 </div>
@@ -213,11 +653,9 @@
                         </div>
                     </div>
 
-                    <!-- TAB 2: Book Appointment -->
+                    <!-- TAB 2: Appointments -->
                     <div class="tab-content" id="tab-appointments">
                         <h2 class="tab-title">Your Appointments</h2>
-
-                        <!-- Upcoming List -->
                         <div class="appointment-card upcoming">
                             <div class="appt-date">
                                 <span class="day">05</span>
@@ -236,7 +674,6 @@
                             </div>
                         </div>
 
-                        <!-- Book New CTA -->
                         <div class="book-new-cta">
                             <h3>Ready for your next masterpiece?</h3>
                             <p>Schedule a new consultation with our design experts.</p>
@@ -248,7 +685,6 @@
                     <div class="tab-content" id="tab-orders">
                         <h2 class="tab-title">Order History</h2>
                         <div class="orders-list">
-                            <!-- Order Item 1 -->
                             <div class="order-item">
                                 <div class="order-header">
                                     <span class="order-id">Order #KE-8834</span>
@@ -261,28 +697,6 @@
                                     <div class="order-product-details">
                                         <h4>Midnight Serenade</h4>
                                         <p>Size: Custom | Color: Midnight Blue</p>
-                                        <span class="order-price">Price on Request</span>
-                                    </div>
-                                    <div class="order-status-wrapper">
-                                        <span class="status-badge delivered">Delivered</span>
-                                        <button class="btn btn-text btn-sm">View Invoice</button>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Order Item 2 -->
-                            <div class="order-item">
-                                <div class="order-header">
-                                    <span class="order-id">Order #KE-7102</span>
-                                    <span class="order-date">Feb 10, 2025</span>
-                                </div>
-                                <div class="order-body">
-                                    <div class="order-product-img"
-                                        style="background-image: url('assets/images/collection_golden_horizon_1767864357028.png');">
-                                    </div>
-                                    <div class="order-product-details">
-                                        <h4>Golden Horizon</h4>
-                                        <p>Size: 38 (EU) | Color: Sunset Gold</p>
                                         <span class="order-price">Price on Request</span>
                                     </div>
                                     <div class="order-status-wrapper">
@@ -325,6 +739,10 @@
                             <div class="form-group">
                                 <label>New Password</label>
                                 <input type="password" class="form-control" placeholder="New password">
+                            </div>
+                            <div class="form-group">
+                                <label>Confirm New Password</label>
+                                <input type="password" class="form-control" placeholder="Confirm password">
                             </div>
 
                             <button type="button" class="btn btn-primary">Save Changes</button>
@@ -387,7 +805,6 @@
     <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="assets/js/main.js"></script>
-    <!-- Simple inline script for account page logic -->
     <script>
         // Init AOS
         AOS.init({
@@ -396,23 +813,33 @@
             offset: 100
         });
 
-        // Simple mock authentication logic
+        // Authentication logic
         function loginDemo() {
+            // Get form values
+            const email = document.getElementById('login-email')?.value || document.getElementById('reg-email').value;
+            const firstName = document.getElementById('reg-first-name')?.value || 'Jane';
+            const lastName = document.getElementById('reg-last-name')?.value || 'Doe';
+
+            // Update user name in dashboard
+            document.querySelector('.user-name').textContent = `${firstName} ${lastName}`;
+            document.querySelector('.tab-title').textContent = `Welcome back, ${firstName}`;
+
+            // Show dashboard, hide auth
             document.getElementById('auth-section').style.display = 'none';
-            document.getElementById('dashboard-section').style.display = 'flex';
-            // Scroll to top of dashboard
-            document.querySelector('.account-hero').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('dashboard-section').style.display = 'grid';
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function logoutDemo() {
             document.getElementById('dashboard-section').style.display = 'none';
-            document.getElementById('auth-section').style.display = 'flex';
-            // Scroll to top
-            document.querySelector('.account-hero').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('auth-section').style.display = 'grid';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         // Tab Switching Logic
-        function switchTab(tabId) {
+        function switchTab(tabId, event) {
             // Hide all contents
             const contents = document.querySelectorAll('.tab-content');
             contents.forEach(content => content.classList.remove('active'));
@@ -424,15 +851,10 @@
             const navLinks = document.querySelectorAll('.dash-nav-link');
             navLinks.forEach(link => link.classList.remove('active'));
 
-            // Find the button that called this function (rough match)
-            // Ideally passing 'this' would be better, but we can find by onclick text
-            // Or simpler: iterate and check which one calls this tabId
-            // For now, let's just use event.currentTarget if possible, or querySelector based on known structure
-
-            // Re-selecting based on tabId mapping manually for simplicity in this vanilla block
-            // Actually, let's just use the index approach or add IDs to buttons. 
-            // Better: 
-            event.currentTarget.classList.add('active');
+            // Add active class to clicked button
+            if (event) {
+                event.currentTarget.classList.add('active');
+            }
         }
     </script>
 </body>

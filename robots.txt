@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or account-related pages from being indexed
+Disallow: /account.html
+Disallow: /assets/js/
+Disallow: /assets/css/
+
+# Allow important pages
+Allow: /index.html
+Allow: /collections.html
+Allow: /bags.html
+Allow: /about.html
+Allow: /bespoke.html
+Allow: /contact.html
+
+# Allow images and assets for better SEO
+Allow: /assets/images/
+
+# Sitemap location
+Sitemap: https://katyuraelite.com/sitemap.xml
+
+# Crawl-delay (optional - adjust based on server capacity)
+Crawl-delay: 1
